@@ -1,0 +1,40 @@
+{
+  "_comment": "Template for ~/.claude/settings.json. The installer merges this into your existing settings without clobbering. NEVER put real secrets here — use placeholders and set real values as environment variables or via a secret store.",
+  "env": {
+    "FIGMA_ACCESS_TOKEN": "REPLACE_ME_or_remove",
+    "FIGMA_PERSONAL_ACCESS_TOKEN": "REPLACE_ME_or_remove"
+  },
+  "enabledPlugins": {
+    "vercel-plugin@vercel-vercel-plugin": true,
+    "engineering-skills@claude-code-skills": true,
+    "figma@claude-plugins-official": true,
+    "andrej-karpathy-skills@karpathy-skills": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-code-skills": {
+      "source": { "source": "git", "url": "https://github.com/alirezarezvani/claude-skills.git" }
+    },
+    "karpathy-skills": {
+      "source": { "source": "github", "repo": "forrestchang/andrej-karpathy-skills" }
+    }
+  },
+  "effortLevel": "max",
+  "model": "opus[1m]",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          { "type": "command", "command": "__CLAUDE_HOME__/hooks/format-on-edit.sh" }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "__CLAUDE_HOME__/hooks/project-bootstrap-check.sh" }
+        ]
+      }
+    ]
+  }
+}

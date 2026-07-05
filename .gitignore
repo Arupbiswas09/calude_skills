@@ -1,0 +1,13 @@
+# Never commit secrets or personal memory
+memory-graph.json
+*.local.json
+.env
+.env.*
+settings.local.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.pyc

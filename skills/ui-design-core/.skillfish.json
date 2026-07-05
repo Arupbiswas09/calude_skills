@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "ui-design-core",
+  "owner": "protagonistss",
+  "repo": "claude-plugins",
+  "path": "plugins/ui-design/skills/ui-design-core",
+  "branch": "main",
+  "sha": "4228c348d3bfb1bf0bfc7d56cb7ed35aa487da7f",
+  "source": "manual"
+}

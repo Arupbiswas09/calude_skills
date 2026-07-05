@@ -1,0 +1,3 @@
+{"type":"entity","name":"Me","entityType":"person","observations":["Replace with your role and preferences","Example: prefers concise answers, token-efficient tool use"]}
+{"type":"entity","name":"Example Project","entityType":"project","observations":["Replace with a real project","What it is in one line","A key architectural decision and why","A gotcha newcomers hit"]}
+{"type":"relation","from":"Me","to":"Example Project","relationType":"works on"}

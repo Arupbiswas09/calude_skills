@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "ui-design-a11y",
+  "owner": "protagonistss",
+  "repo": "claude-plugins",
+  "path": "plugins/ui-design/skills/ui-design-a11y",
+  "branch": "main",
+  "sha": "9e5c5bfbcff1857b305d2879f0cc5e46a4d487ed",
+  "source": "manual"
+}
